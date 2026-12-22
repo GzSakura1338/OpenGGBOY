@@ -1,0 +1,6 @@
+{
+  "parent": "ggboy:spear/spear_in_hand",
+  "textures": {
+    "layer0": "ggboy:item/spear/stone_spear_in_hand"
+  }
+}

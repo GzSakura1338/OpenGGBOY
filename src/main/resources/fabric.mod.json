@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "ggboy",
+  "version": "${version}",
+  "name": "GGBOY",
+  "description": "GGBOY is a Minecraft utility mod aimed at anarchy servers, giving you useful features for combat and utility.",
+  "authors": [
+    "ggboy",
+    "0ay",
+    "ete",
+    "5k1D(Astral Verification)"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "GPL-3.0",
+  "icon": "assets/ggboy/icon.png",
+  "environment": "*",
+  "accessWidener": "ggboy.accesswidener",
+  "entrypoints": {
+    "main": [
+      "me.ggboy.GGBoyClient"
+    ]
+  },
+  "mixins": [
+    "ggboy.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.2",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

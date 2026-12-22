@@ -1,0 +1,177 @@
+{
+  "notice1": {
+    "sounds": [
+      "ggboy:notice1"
+    ]
+  },
+  "notice2": {
+    "sounds": [
+      "ggboy:notice2"
+    ]
+  },
+  "notice3": {
+    "sounds": [
+      "ggboy:notice3"
+    ]
+  },
+  "keypress": {
+    "sounds": [
+      "ggboy:keypress"
+    ]
+  },
+  "keyrelease": {
+    "sounds": [
+      "ggboy:keyrelease"
+    ]
+  },
+  "uwu": {
+    "sounds": [
+      "ggboy:uwu"
+    ]
+  },
+  "disable": {
+    "sounds": [
+      "ggboy:disable"
+    ]
+  },
+  "enable": {
+    "sounds": [
+      "ggboy:enable"
+    ]
+  },
+  "moan1": {
+    "sounds": [
+      "ggboy:moan1"
+    ]
+  },
+  "moan2": {
+    "sounds": [
+      "ggboy:moan2"
+    ]
+  },
+  "moan3": {
+    "sounds": [
+      "ggboy:moan3"
+    ]
+  },
+  "moan4": {
+    "sounds": [
+      "ggboy:moan4"
+    ]
+  },
+  "skeet": {
+    "sounds": [
+      "ggboy:skeet"
+    ]
+  },
+  "orthodox": {
+    "sounds": [
+      "ggboy:orthodox"
+    ]
+  },
+  "boolean": {
+    "sounds": [
+      "ggboy:boolean"
+    ]
+  },
+  "scroll": {
+    "sounds": [
+      "ggboy:scroll"
+    ]
+  },
+  "swipein": {
+    "sounds": [
+      "ggboy:swipein"
+    ]
+  },
+  "swipeout": {
+    "sounds": [
+      "ggboy:swipeout"
+    ]
+  },
+  "pmsound": {
+    "sounds": [
+      "ggboy:pmsound"
+    ]
+  },
+  "rifk": {
+    "sounds": [
+      "ggboy:rifk"
+    ]
+  },
+  "cutie": {
+    "sounds": [
+      "ggboy:cutie"
+    ]
+  },
+  "cirt1": {
+    "sounds": [
+      "ggboy:cirt1"
+    ]
+  },
+  "cirt2": {
+    "sounds": [
+      "ggboy:cirt2"
+    ]
+  },
+  "cirt3": {
+    "sounds": [
+      "ggboy:cirt3"
+    ]
+  },
+  "chat1": {
+    "sounds": [
+      "ggboy:chat1"
+    ]
+  },
+  "chat2": {
+    "sounds": [
+      "ggboy:chat2"
+    ]
+  },
+  "chat3": {
+    "sounds": [
+      "ggboy:chat3"
+    ]
+  },
+  "fly1": {
+    "sounds": [
+      "ggboy:fly1"
+    ]
+  },
+  "fly2": {
+    "sounds": [
+      "ggboy:fly2"
+    ]
+  },
+  "fly3": {
+    "sounds": [
+      "ggboy:fly3"
+    ]
+  },
+  "warning": {
+    "sounds": [
+      "ggboy:warning"
+    ]
+  },
+  "spearuse": {
+    "sounds": [
+      "ggboy:spear_use"
+    ]
+  },
+  "spearattack1": {
+    "sounds": [
+      "ggboy:spear_attack1"
+    ]
+  },
+  "spearattack2": {
+    "sounds": [
+      "ggboy:spear_attack2"
+    ]
+  },
+  "spearattack3": {
+    "sounds": [
+      "ggboy:spear_attack3"
+    ]
+  }
+}

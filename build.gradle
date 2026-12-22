@@ -1,0 +1,95 @@
+plugins {
+    id 'fabric-loom' version '1.16.3'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.fabricmc.net/' }
+    maven { url = 'https://maven.meteordev.org/releases' }
+    maven { url = 'https://maven.meteordev.org/snapshots' }
+    maven { url = 'https://api.modrinth.com/maven' }
+}
+
+loom {
+    accessWidenerPath = file('src/main/resources/ggboy.accesswidener')
+    runs {
+        client {
+            vmArgs '-Dfile.encoding=UTF-8', '-Dsun.stdout.encoding=UTF-8', '-Dsun.stderr.encoding=UTF-8', '-Xmx2G'
+            if (project.hasProperty('noCrashGui')) {
+                vmArg '-Dfabric.debug.throwDirectly=true'
+            }
+            if (project.hasProperty('quickPlaySingleplayer')) {
+                programArgs '--quickPlaySingleplayer', project.property('quickPlaySingleplayer').toString()
+            }
+        }
+    }
+}
+
+sourceSets {
+    stubs {
+        java.srcDir 'src/stubs/java'
+    }
+}
+
+sourceSets.stubs.compileClasspath += files({ configurations.compileClasspath.files.findAll { !it.path.replace('\\', '/').matches('.*/build/(classes/java|resources)/stubs.*') } })
+
+dependencies {
+    compileOnly sourceSets.stubs.output
+    compileOnly 'org.projectlombok:lombok:1.18.36'
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+    // runClient 运行时必需模组（GGBoyClient.onInitialize 强校验 Baritone 与 Litematica）
+    modRuntimeOnly 'meteordevelopment:baritone:1.21.4-SNAPSHOT'
+    runtimeOnly files('libs/nether-pathfinder-1.4.1.jar')
+    modRuntimeOnly 'maven.modrinth:malilib:0.23.5'
+    modRuntimeOnly 'maven.modrinth:litematica:0.21.7'
+
+    // 原 JAR 里打包进来的第三方依赖（版本取自 META-INF/maven/*/pom.properties 与 MANIFEST 的 Class-Path）
+    implementation 'com.alibaba.fastjson2:fastjson2:2.0.56'
+    implementation 'org.javassist:javassist:3.28.0-GA'
+    implementation 'org.reflections:reflections:0.10.2'
+    implementation 'org.slf4j:slf4j-api:1.7.32'
+    implementation 'com.google.code.findbugs:jsr305:3.0.2'
+    implementation 'meteordevelopment:discord-ipc:1.1'
+    include 'com.alibaba.fastjson2:fastjson2:2.0.56'
+    include 'org.javassist:javassist:3.28.0-GA'
+    include 'org.reflections:reflections:0.10.2'
+    include 'meteordevelopment:discord-ipc:1.1'
+
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    testImplementation 'org.ow2.asm:asm:9.7.1'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '100000', '-Xmaxwarns', '10', '-XDshould-stop.ifError=FLOW']
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand 'version': inputs.properties.version
+    }
+}

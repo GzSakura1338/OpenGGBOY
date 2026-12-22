@@ -1,0 +1,39 @@
+accessWidener	v2	named
+accessible	class	net/minecraft/client/render/BackgroundRenderer$StatusEffectFogModifier
+accessible	class	net/minecraft/client/render/OutlineVertexConsumerProvider$OutlineVertexConsumer
+accessible	class	net/minecraft/client/render/item/HeldItemRenderer$HandRenderType
+accessible	class	net/minecraft/network/NetworkStateBuilder$PacketType
+accessible	method	net/minecraft/client/world/ClientWorld	getPendingUpdateManager	()Lnet/minecraft/client/network/PendingUpdateManager;
+accessible	class	net/minecraft/client/world/ClientChunkManager$ClientChunkMap
+accessible	field	net/minecraft/client/network/AbstractClientPlayerEntity	playerListEntry	Lnet/minecraft/client/network/PlayerListEntry;
+accessible	method	net/minecraft/entity/Entity	setFlag	(IZ)V
+accessible	method	net/minecraft/entity/LivingEntity	tryUseDeathProtector	(Lnet/minecraft/entity/damage/DamageSource;)Z
+accessible	field	net/minecraft/network/packet/s2c/play/ExplosionS2CPacket	center	Lnet/minecraft/util/math/Vec3d;
+accessible	method	net/minecraft/client/gui/DrawContext	drawItemBar	(Lnet/minecraft/item/ItemStack;II)V
+accessible	method	net/minecraft/entity/projectile/FireworkRocketEntity	explodeAndRemove	(Lnet/minecraft/server/world/ServerWorld;)V
+accessible	field	net/minecraft/entity/LivingEntity	itemUseTimeLeft	I
+accessible	method	net/minecraft/entity/LivingEntity	consumeItem	()V
+accessible	field	net/minecraft/client/gui/hud/BossBarHud	bossBars	Ljava/util/Map;
+accessible	field	net/minecraft/client/option/GameOptions	sneakToggled	Lnet/minecraft/client/option/SimpleOption;
+accessible	field	net/minecraft/network/packet/c2s/play/PlayerInteractEntityC2SPacket	entityId	I
+accessible	field	net/minecraft/network/packet/c2s/play/PlayerInteractEntityC2SPacket	type	Lnet/minecraft/network/packet/c2s/play/PlayerInteractEntityC2SPacket$InteractTypeHandler;
+accessible	field	net/minecraft/network/packet/c2s/play/PlayerInteractEntityC2SPacket	ATTACK	Lnet/minecraft/network/packet/c2s/play/PlayerInteractEntityC2SPacket$InteractTypeHandler;
+accessible	class	net/minecraft/network/packet/c2s/play/PlayerInteractEntityC2SPacket$InteractType
+accessible	method	net/minecraft/network/packet/c2s/play/PlayerInteractEntityC2SPacket$InteractTypeHandler	getType	()Lnet/minecraft/network/packet/c2s/play/PlayerInteractEntityC2SPacket$InteractType;
+accessible	method	net/minecraft/network/packet/c2s/play/PlayerInteractEntityC2SPacket	write	(Lnet/minecraft/network/PacketByteBuf;)V
+accessible	field	net/minecraft/client/MinecraftClient	itemUseCooldown	I
+accessible	class	net/minecraft/client/particle/FireworksSparkParticle$Explosion
+accessible	method	net/minecraft/client/particle/FireworksSparkParticle$Explosion	<init>	(Lnet/minecraft/client/world/ClientWorld;DDDDDDLnet/minecraft/client/particle/ParticleManager;Lnet/minecraft/client/particle/SpriteProvider;)V
+accessible	method	net/minecraft/client/particle/Particle	setColor	(FFF)V
+accessible	method	net/minecraft/client/particle/Particle	setAlpha	(F)V
+accessible	method	net/minecraft/client/render/entity/PlayerEntityRenderer	setupTransforms	(Lnet/minecraft/client/render/entity/state/PlayerEntityRenderState;Lnet/minecraft/client/util/math/MatrixStack;FF)V
+accessible	field	net/minecraft/client/render/entity/LivingEntityRenderer	itemModelResolver	Lnet/minecraft/client/item/ItemModelManager;
+accessible	class	net/minecraft/network/handler/PacketCodecDispatcher$PacketType
+accessible	field	net/minecraft/network/handler/PacketCodecDispatcher$PacketType	codec	Lnet/minecraft/network/codec/PacketCodec;
+accessible	method	net/minecraft/client/network/ClientPlayerInteractionManager	syncSelectedSlot	()V
+accessible	class	net/minecraft/client/font/TextRenderer$Drawer
+accessible	method	net/minecraft/client/font/TextRenderer$Drawer	drawGlyphs	()V
+accessible	field	net/minecraft/client/font/TextRenderer$Drawer	x	F
+accessible	field	net/minecraft/client/font/TextRenderer$Drawer	y	F
+accessible	method	net/minecraft/client/font/TextRenderer$Drawer	drawLayer	(F)F
+accessible	field	net/minecraft/client/particle/Particle	random	Lnet/minecraft/util/math/random/Random;
